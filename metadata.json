@@ -1,0 +1,6 @@
+{
+  "name": "Gii TV",
+  "description": "A 10-foot, D-pad-first streaming UI powered by live TMDB metadata with an offline demo catalog, favourites, search, and profile switching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

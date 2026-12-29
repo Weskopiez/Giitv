@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">Gii TV</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_movies">Movies</string>
+    <string name="nav_series">Series</string>
+    <string name="nav_favourites">Favourites</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_log_out">Log Out</string>
+
+    <!-- Top bar & chrome -->
+    <string name="search_placeholder">Search movies, series, genres…</string>
+    <string name="demo_data_chip">DEMO DATA</string>
+    <string name="live_tmdb_chip">TMDB LIVE</string>
+    <string name="notifications_title">What’s New</string>
+    <string name="notifications_cd">Notifications</string>
+    <string name="profile_avatar_cd">Switch profile</string>
+    <string name="brand_wordmark">Gii</string>
+    <string name="brand_wordmark_suffix">TV</string>
+    <string name="profile_label">Active profile</string>
+    <string name="back_cd">Go back</string>
+    <string name="clear_search_cd">Clear search</string>
+
+    <!-- Greeting -->
+    <string name="greeting_morning">Good morning, %1$s</string>
+    <string name="greeting_afternoon">Good afternoon, %1$s</string>
+    <string name="greeting_evening">Good evening, %1$s</string>
+
+    <!-- Home & Hero -->
+    <string name="action_play">Play</string>
+    <string name="action_my_list">My List</string>
+    <string name="action_in_list">In My List</string>
+    <string name="action_more_info">More Info</string>
+    <string name="action_see_all">See all</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_close">Close</string>
+    <string name="section_trending">Trending Now</string>
+    <string name="section_popular_movies">Popular Movies</string>
+    <string name="section_popular_series">Popular Series</string>
+    <string name="section_now_playing">In Theatres</string>
+    <string name="section_more_like_this">More Like This</string>
+    <string name="hero_featured_label">FEATURED</string>
+
+    <!-- Library / Catalogue -->
+    <string name="movies_title">Movies</string>
+    <string name="movies_subtitle">Blockbusters, cinema releases, and acclaimed films</string>
+    <string name="series_title">Series</string>
+    <string name="series_subtitle">Prestige dramas, sci-fi sagas, and bingeable originals</string>
+    <string name="filter_all">All</string>
+    <string name="filter_popular">Popular</string>
+    <string name="filter_top_rated">Top Rated</string>
+    <string name="filter_now_playing">Now Playing</string>
+
+    <!-- Favourites -->
+    <string name="favourites_title">Favourites</string>
+    <string name="favourites_subtitle">Saved titles for %1$s</string>
+    <string name="favourites_empty_title">Your list is quiet</string>
+    <string name="favourites_empty_body">Save any movie or series with My List and it will appear right here, synced on this device.</string>
+    <string name="favourites_empty_cta">Explore Home</string>
+    <string name="toast_added_to_list">Added to My List</string>
+    <string name="toast_removed_from_list">Removed from My List</string>
+
+    <!-- Search -->
+    <string name="search_title">Search</string>
+    <string name="search_subtitle">Find movies, series, and genres across the catalogue</string>
+    <string name="search_suggestions_label">Trending searches</string>
+    <string name="search_no_results_title">No matches for “%1$s”</string>
+    <string name="search_no_results_body">Try a shorter keyword or pick one of the popular suggestions above.</string>
+    <string name="search_hint_min_chars">Type at least 2 characters to search</string>
+
+    <!-- Detail -->
+    <string name="media_type_movie">Movie</string>
+    <string name="media_type_tv">Series</string>
+    <string name="detail_synopsis_label">Synopsis</string>
+    <string name="detail_rating_cd">Rating %1$s out of 10</string>
+    <string name="detail_added_heart_cd">Saved in My List</string>
+    <string name="detail_cast_label">Featured Credits</string>
+    <string name="detail_details_label">Details</string>
+
+    <!-- Profile Picker / Log Out Gate -->
+    <string name="profile_gate_title">Who’s watching?</string>
+    <string name="profile_gate_subtitle">Pick a profile to continue to Gii TV</string>
+    <string name="profile_goldwin_role">Cinema • Sci-Fi • Thrillers</string>
+    <string name="profile_tziona_role">Series • Fantasy • Drama</string>
+    <string name="profile_switch_action">Switch</string>
+
+    <!-- States -->
+    <string name="error_generic_title">Couldn’t load titles</string>
+    <string name="error_generic_body">Check your connection and try again.</string>
+    <string name="error_empty_title">Nothing to show here</string>
+    <string name="error_empty_body">Please try refreshing in a moment.</string>
+
+    <!-- Player overlay -->
+    <string name="player_demo_banner">METADATA PREVIEW • Media3 playback integration point</string>
+    <string name="player_demo_notice">TMDB provides artwork and metadata only. Connect Media3 ExoPlayer with your CDN or DRM stream URL here.</string>
+    <string name="player_play_cd">Play</string>
+    <string name="player_pause_cd">Pause</string>
+    <string name="player_rewind_cd">Rewind 10 seconds</string>
+    <string name="player_forward_cd">Forward 10 seconds</string>
+    <string name="player_audio_subtitles">Audio &amp; Subtitles</string>
+    <string name="player_quality_label">4K HDR • Dolby Atmos</string>
+</resources>
